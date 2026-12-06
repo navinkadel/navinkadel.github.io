@@ -4,7 +4,7 @@
       i got sciencepilled by edutainment youtube videos as a child
   <br><br>  
 and the one that changed my brain chemistry forever was vsauce's video on consciousness called <a href="www.youtube.com/watch?v=evQsOFQju08">'Is Your Red the Same as My Red'</a>
-<br><br> now i study neurobiology in university! my hope is that i can help create an understanding of the biology that will sharpen the philosophy that will actually answer the question... sort of like how the vitalism faded after biochemistry showed that life's processes could be explained by chemistry. maybe consciousness will be reframed in a similar way...
+<br><br> now i study neurobiology in university! my hope is that i can help create an understanding of the biology that will sharpen the philosophy that might actually answer the question... sort of like how the vitalism faded after wöhler showed that biochemistry could explain life's processes. maybe consciousness will be reframed in a similar way...
   
 
 <br><br>
